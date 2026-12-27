@@ -1,0 +1,2 @@
+# homelab
+project documentation
