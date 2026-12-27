@@ -12,5 +12,13 @@ Set up a Kali Linux VM to practice security skills on TryHackMe.
 
 ## Steps
 1. Install, setup, and configure VirtualBox and Kali VM
-2. Attempt to update the fresh Kali box 
+2. Update the fresh Kali box 
 3. Download THM OpenVPN config file and configure VPN
+
+## VM configuration
+![VirtualBox settings for the Kali VM](boxconfig.png)
+
+## Result
+Kali connects to TryHackMe over OpenVPN. The log shows
+"Initialization Sequence Completed," and the VM received an address on tun0.
+![OpenVPN connected](VPNconnected.png)
