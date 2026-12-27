@@ -16,5 +16,5 @@ skills while studying for the CompTIA A+, as well as future certs. This repo is 
 
 ## Hardware
 - Desktop: Ryzen 7 3700X, 16GB RAM, RX 580
-- Laptop: TBD
+- Laptop: Laptop: Dell Latitude 5520, i7-1185G7, 16GB RAM
 - Mini PC: TBD
